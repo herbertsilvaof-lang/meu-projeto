@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "HS Brand Marketing",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "--directory", "/Users/herbertsilva/Desktop/meu-projeto", "3000"],
+      "port": 3000,
+      "autoPort": false
+    }
+  ]
+}
